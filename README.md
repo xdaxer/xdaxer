@@ -2,9 +2,9 @@
 
 # 🌊 Hi, I'm Abdullah!
 
-## 🌟 Current Project: X (Twitter) Clone
+## 🌟 Current Project: Polymind
 
->I am building a fully functional social media platform that replicates the core features of Twitter using React, modular SCSS, Socket.IO, Express.js, JWT, and SQLite. This project incorporates real-time messaging, user authentication, and database operations, allowing me to apply modern web technologies in practice.
+>Polymind is a multi-modal artificial intelligence platform that aims to increase productivity by using multiple LLMs simultaneously.
 ## 🚀 Tools and Technologies I Use
 
 - ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
