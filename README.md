@@ -2,9 +2,6 @@
 
 # 🌊 Hi, I'm Abdullah!
 
-## 🌟 Current Project: Polymind
-
->Polymind is a multi-modal artificial intelligence platform that aims to increase productivity by using multiple LLMs simultaneously.
 ## 🚀 Tools and Technologies I Use
 
 - ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -21,7 +18,6 @@
 I am always curious, inquisitive, and eager to learn. I am currently a student at Iskenderun Technical University. I spend my days writing code, listening to music, or watching movies. I love doing all of these.
 
 ## 🌱 Current Focus
-- X Clone
 - Learning Docker
 
 ## 🎧 Currently Listening
