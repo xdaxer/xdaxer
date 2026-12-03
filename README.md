@@ -19,10 +19,7 @@
 
 ## 👨‍💻 About Me
 
-I am always curious, inquisitive, and eager to learn. I am currently a student at Iskenderun Technical University. I spend my days writing code, listening to music, or watching movies. I love doing all of these.
-
-## 🌱 Current Focus
-- Learning Docker
+I am always curious, inquisitive, and eager to learn. I graduated from Iskenderun Technical University with an associate degree in Computer Programming in 2026. I spend my days writing code, listening to music, or watching movies. I love doing all of these.
 
 ## 🎧 Currently Listening
 
