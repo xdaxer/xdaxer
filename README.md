@@ -21,6 +21,11 @@
 
 I am always curious, inquisitive, and eager to learn. I graduated from Iskenderun Technical University with an associate degree in Computer Programming in 2026. I spend my days writing code, listening to music, or watching movies. I love doing all of these.
 
+## 🛠️ Projects
+
+- **[Koy](https://github.com/koyhq/koy):** An open-source notch and dock app for Windows. I'm one of its two main developers.
+- **[PolyMind](https://github.com/xdaxer/PolyMind):** A full-stack AI platform that sends one prompt to GPT, Gemini, DeepSeek and Perplexity in parallel.
+
 ## 🎧 Currently Listening
 
 ![Spotify](https://spotify-recently-played-readme.vercel.app/api?user=31m7r66ullogygluxeia3tvt4hhu&count=1)
